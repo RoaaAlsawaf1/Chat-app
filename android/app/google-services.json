@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "927177225375",
+    "project_id": "realtimechatapp-d31d1",
+    "storage_bucket": "realtimechatapp-d31d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927177225375:android:7f60d082835c72b7791eaa",
+        "android_client_info": {
+          "package_name": "com.example.chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "927177225375-3mn210aoi9dp6qns9h0d606cuoutlrtq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chat",
+            "certificate_hash": "c7ffd1510a2775b910d0bac812d3a96f0fa352fc"
+          }
+        },
+        {
+          "client_id": "927177225375-do746et4mnd6es50927mao1l63ds8vkh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKIOmzuqrNYKD3UxWTd9weu2Kx94LjjUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "927177225375-do746et4mnd6es50927mao1l63ds8vkh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
